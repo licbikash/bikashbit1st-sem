@@ -1,0 +1,82 @@
+
+/* Page design */
+body {
+    background: linear-gradient(120deg, #74ebd5, #9face6);
+    font-family: Arial;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Heading */
+h2 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    text-shadow: 2px 2px 5px gray;
+}
+
+/* Form design */
+form {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 30px;
+    width: 300px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* Input design */
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+/* Input focus effect */
+input:focus {
+    border-color: blue;
+    box-shadow: 0 0 8px lightblue;
+    outline: none;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    background: linear-gradient(to right, blue, purple);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+input[type="submit"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px gray;
+}
+
+/* Button click */
+input[type="submit"]:active {
+    transform: scale(0.95);
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+    body {
+        padding: 15px;
+    }
+
+    form {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}

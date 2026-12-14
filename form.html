@@ -1,13 +1,12 @@
+
 <html>
 <head>
+<title>Student Form</title>
 
-<style>
-#name, #email {
-    font-size: 16px;
-    color: red;
-    background-color: yellow;
-}
-</style>
+
+<link rel="style" href="style.css">
+
+
 
 </head>
 
@@ -16,19 +15,21 @@
 <h2>Student Form</h2>
 
 <form>
-    Name:name
-    <input type="text" id="name" required>
+
+    Name:
+    <input type="text" id="name" placeholder="Enter your name" required>
     <br><br>
 
     Email:
-    <input type="email" id="email" required>
+    <input type="email" id="email" placeholder="Enter your email" required>
     <br><br>
 
     Password:
-    <input type="password" required minlength="4">
+    <input type="password" placeholder="Enter password" required minlength="4">
     <br><br>
 
     <input type="submit" value="Submit">
+
 </form>
 
 </body>
